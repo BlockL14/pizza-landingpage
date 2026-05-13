@@ -1,0 +1,45 @@
+body{
+    margin: 0;
+    margin-top: 0;
+    background-color: #7B0220;
+}
+.Pizzaria-logo{
+    margin-bottom: 0;
+    width: 1920px;
+    height: auto;
+}
+.Pizza-gotosa{
+    width: 1920px;
+    height: auto;
+}
+.opcoes{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 10px;
+    background-color: white;
+    border-radius: 40px;
+    width: 850px;
+}
+.ifood{
+    width: auto;
+    height: 350px;
+}
+.menu{
+    width: auto;
+    height: 350px;
+}
+.anuncio{
+    width: 1920px;
+    height: auto;
+}
+.opções{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+.quem-somos{
+    background-color: #fff;
+}
